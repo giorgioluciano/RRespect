@@ -5,8 +5,9 @@ The notice below is reproduced verbatim from
 legacy/pyReSpect-time-master/LICENSE in the historical ReSpectR
 reference commit 16291f92f2f8c0034c554af9866e65ea555c4f0c.
 It is retained to preserve the upstream notice during repository cleanup.
-This notice does not change ReSpectR's declared GPL-3 licence and does
-not establish the licensing of other upstream components.
+ReSpectR is distributed under the MIT licence (see the LICENSE file).
+This notice does not by itself establish the licensing of other
+upstream components.
 
 MIT License
 

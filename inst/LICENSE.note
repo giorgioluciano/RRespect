@@ -12,10 +12,9 @@ legacy/pyReSpect-time-master/LICENSE at the historical repository commit
 16291f92f2f8c0034c554af9866e65ea555c4f0c, and was already preserved in
 inst/COPYRIGHTS before the legacy source tree was removed.
 
-This upstream notice does not replace ReSpectR's declared GPL-3 licence
-and does not establish the licensing of other upstream components.
-See COPYRIGHTS (inst/COPYRIGHTS in the source repository) for additional
-historical source attributions.
+ReSpectR itself is distributed under the MIT licence (see the LICENSE
+file). See COPYRIGHTS (inst/COPYRIGHTS in the source repository) for
+additional historical source attributions.
 
 MIT License
 

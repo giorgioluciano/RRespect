@@ -5,12 +5,13 @@ Version: 0.5.0
 Authors@R:
         c(
             person(given = "Giorgio", family = "Luciano", role = c("aut", "cre"), email = "giorgio.luciano@cnr.it"),
-            person(given = "Kristian Hovde", family = "Liland", role = "ctb", email = "kristian.liland@nmbu.no")
+            person(given = "Kristian Hovde", family = "Liland", role = "aut", email = "kristian.liland@nmbu.no"),
+            person(given = "Sachin", family = "Shanbhag", role = c("aut", "cph"))
         )
 Description: Tools for continuous and discrete relaxation spectrum extraction in
     time-domain and frequency-domain workflows, including utilities for explicit
     output writing and batch progress reporting.
-License: GPL-3
+License: MIT + file LICENSE
 URL: https://github.com/giorgioluciano/RRespect
 BugReports: https://github.com/giorgioluciano/RRespect/issues
 Encoding: UTF-8

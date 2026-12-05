@@ -51,6 +51,6 @@ Historical prototypes and generated artifacts under `legacy/` have been removed 
 
 ## Licence and support
 
-The package currently declares GPL-3. Upstream notices and attribution must be reviewed before final submission; this cleanup does not relicense third-party material.
+ReSpectR is distributed under the MIT licence; see the `LICENSE` file. The upstream MIT notice for the time-domain Python source and the preserved attributions are in `inst/LICENSE.note` and `inst/COPYRIGHTS`.
 
 Report issues at https://github.com/giorgioluciano/RRespect/issues.
