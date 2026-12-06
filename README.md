@@ -10,7 +10,7 @@ remotes::install_github("giorgioluciano/RRespect@v0.5.0")
 library(ReSpectR)
 ```
 
-The historical validation reference is tag `v0.5.0`, commit `16291f92f2f8c0034c554af9866e65ea555c4f0c`. The `submission-cleanup` branch is a work in progress, not a new validated release.
+The historical validation reference is tag `v0.5.0`, commit `16291f92f2f8c0034c554af9866e65ea555c4f0c`. The `main` branch contains the cleaned package source prepared for submission; it is not a new validated release.
 
 ## Basic workflow
 
@@ -47,7 +47,7 @@ devtools::test()
 devtools::check(cran = TRUE, manual = FALSE)
 ```
 
-Historical prototypes and generated artifacts under `legacy/` have been removed from this branch. They remain available in the historical `v0.5.0` tag. Required package data remain in `inst/extdata`, and the `solver = "legacy"` implementation under `R/` is retained. Upstream notices are preserved in `inst/COPYRIGHTS`. A separate snapshot of commit `fe79ff849ae62b8effe35385545a55d646b7b16e`, with `legacy/` removed, completed R CMD check with 0 errors, 0 warnings and 2 notes (new submission; current time could not be verified). The launching session used R 4.5.2 on Windows 11. This is not a claim that the subsequent final cleanup commit has already passed new checks; final package checks remain required.
+Historical prototypes and generated artifacts under `legacy/` have been removed from `main`. They remain available in the historical `v0.5.0` tag. Required package data remain in `inst/extdata`, and the `solver = "legacy"` implementation under `R/` is retained. Upstream notices are preserved in `inst/COPYRIGHTS`. A separate snapshot of commit `fe79ff849ae62b8effe35385545a55d646b7b16e`, with `legacy/` removed, completed R CMD check with 0 errors, 0 warnings and 2 notes (new submission; current time could not be verified). The launching session used R 4.5.2 on Windows 11. This is not a claim that the subsequent final cleanup commit has already passed new checks; final package checks remain required.
 
 ## Licence and support
 
