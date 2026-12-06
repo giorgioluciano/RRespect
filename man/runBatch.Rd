@@ -45,13 +45,9 @@ Data frame summarizing per-file run status and diagnostics.
 Executes continuous and discrete spectrum extraction for a set of input files.
 }
 \examples{
-\dontrun{
-# Process all .dat files in a directory
-results <- runBatch(
-  domain    = "time",
-  dataDir   = "path/to/data",
-  outputRoot = "path/to/output"
-)
+\donttest{
+time_file <- system.file("extdata", "time_tests", "test1.dat", package = "ReSpectR")
+results <- runBatch(domain = "time", dataFiles = time_file, progress = FALSE)
 results[results$status == "error", ]
 }
 }

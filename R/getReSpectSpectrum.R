@@ -11,8 +11,9 @@
 #' @return A list with continuous-spectrum results.
 #' @export
 #' @examples
-#' \dontrun{
-#' par <- setParams(domain = "time", dataFile = "Gt.dat")
+#' \donttest{
+#' time_file <- system.file("extdata", "time_tests", "test1.dat", package = "ReSpectR")
+#' par <- setParams(domain = "time", dataFile = time_file, verbose = FALSE)
 #' crs <- getContinuousSpectrum(par)
 #' # crs$s  — relaxation-time grid
 #' # crs$H  — log-spectrum values
@@ -89,8 +90,9 @@ getContinuousSpectrum <- function(
 #' @return A list with discrete-spectrum results.
 #' @export
 #' @examples
-#' \dontrun{
-#' par <- setParams(domain = "time", dataFile = "Gt.dat")
+#' \donttest{
+#' time_file <- system.file("extdata", "time_tests", "test1.dat", package = "ReSpectR")
+#' par <- setParams(domain = "time", dataFile = time_file, verbose = FALSE)
 #' crs <- getContinuousSpectrum(par)
 #' drs <- getDiscreteSpectrum(par, crs = crs)
 #' # drs$g    — mode weights

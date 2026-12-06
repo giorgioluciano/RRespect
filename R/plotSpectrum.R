@@ -13,7 +13,7 @@
 #' @return Invisibly returns `x`.
 #' @name plot_respect_spectrum
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' time_file <- system.file("extdata", "time_tests", "test1.dat", package = "ReSpectR")
 #' par <- setParams(domain = "time", dataFile = time_file, verbose = FALSE)
 #' crs <- getContinuousSpectrum(par)

@@ -28,7 +28,7 @@ Discrete-spectrum results show Maxwell modes overlaid on the continuous
 envelope, plus the fitted response implied by the discrete modes.
 }
 \examples{
-\dontrun{
+\donttest{
 time_file <- system.file("extdata", "time_tests", "test1.dat", package = "ReSpectR")
 par <- setParams(domain = "time", dataFile = time_file, verbose = FALSE)
 crs <- getContinuousSpectrum(par)

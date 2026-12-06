@@ -31,8 +31,9 @@ Runs a discrete-spectrum solver through the package API.
 The experimental option uses the updated Python-style workflow.
 }
 \examples{
-\dontrun{
-par <- setParams(domain = "time", dataFile = "Gt.dat")
+\donttest{
+time_file <- system.file("extdata", "time_tests", "test1.dat", package = "ReSpectR")
+par <- setParams(domain = "time", dataFile = time_file, verbose = FALSE)
 crs <- getContinuousSpectrum(par)
 drs <- getDiscreteSpectrum(par, crs = crs)
 # drs$g    — mode weights

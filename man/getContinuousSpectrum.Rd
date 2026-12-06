@@ -28,8 +28,9 @@ Runs a continuous-spectrum solver through the package API.
 The experimental TRF option supports both continuous-spectrum domains.
 }
 \examples{
-\dontrun{
-par <- setParams(domain = "time", dataFile = "Gt.dat")
+\donttest{
+time_file <- system.file("extdata", "time_tests", "test1.dat", package = "ReSpectR")
+par <- setParams(domain = "time", dataFile = time_file, verbose = FALSE)
 crs <- getContinuousSpectrum(par)
 # crs$s  — relaxation-time grid
 # crs$H  — log-spectrum values
