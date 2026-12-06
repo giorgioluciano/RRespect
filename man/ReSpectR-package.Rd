@@ -71,12 +71,8 @@ Package repository: \url{https://github.com/giorgioluciano/RRespect}
 
 Authors:
 \itemize{
-  \item Giorgio Luciano \email{giorgio.luciano@cnr.it}
-}
-
-Other contributors:
-\itemize{
-  \item Kristian Hovde Liland \email{kristian.liland@nmbu.no} [contributor]
+  \item Kristian Hovde Liland \email{kristian.liland@nmbu.no}
+  \item Sachin Shanbhag [copyright holder]
 }
 
 }
