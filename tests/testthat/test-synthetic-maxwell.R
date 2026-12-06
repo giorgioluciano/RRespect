@@ -118,6 +118,7 @@ test_that("frequency-domain discrete spectrum reconstructs a Maxwell system", {
 
 
 test_that("frequency-domain discrete spectrum recovers one Maxwell mode", {
+  testthat::skip_on_cran()
   omega <- 10^seq(-4, 4, length.out = 161)
 
   truth_g <- 1000

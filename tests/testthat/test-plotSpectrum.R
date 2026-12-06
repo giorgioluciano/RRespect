@@ -13,6 +13,7 @@ find_extdata_path_test <- function() {
 }
 
 test_that("spectrum results have stable classes", {
+  testthat::skip_on_cran()
   extdata <- find_extdata_path_test()
   time_file <- file.path(extdata, "time_tests", "test1.dat")
 
