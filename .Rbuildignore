@@ -19,3 +19,4 @@
 ^\.git$
 ^pyReSpect-freq-master$
 ^pyReSpect-time-master$
+^cran-comments\.md$
