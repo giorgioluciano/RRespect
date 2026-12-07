@@ -5,7 +5,7 @@
 * This is a new release.
 ## Test environments
 * Local: Windows 11 x64, R 4.5.2
-* win-builder: R-devel (2026-11-17 r90926 ucrt) and R release (4.6.2)
+* win-builder: R-devel (2026-11-17 r90926 ucrt)
 * GitHub Actions: Windows and macOS (R release); Ubuntu (R release, devel, oldrel-1)
 
 ## R CMD check results
